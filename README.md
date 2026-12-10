@@ -20,6 +20,28 @@ I value clear interfaces, natural translations and thoughtful solutions to every
 - **Automation** — simplifying repetitive tasks and everyday workflows.
 - **Software development** — practical solutions to real problems.
 
+## Projects
+
+### Slengani — Сленгани
+
+AI-powered Telegram bot that transforms everyday messages into humorous, character-inspired text. Works directly in chats through inline mode.
+
+*Available · Russian language only*
+
+<p align="left">
+  <a href="https://t.me/slengani_bot"><img src="assets/slengani-telegram.svg" width="224" height="44" alt="Open Slengani in Telegram"></a>
+</p>
+
+### V Korzinu! — В корзину!
+
+Smart shopping assistant with voice and text input, automatic product categorization, and shared family shopping lists.
+
+*Available · Russian language only*
+
+<p align="left">
+  <a href="https://t.me/v_korzinuBot"><img src="assets/v-korzinu-telegram.svg" width="224" height="44" alt="Open V Korzinu! in Telegram"></a>
+</p>
+
 ## Get in touch
 
 I'm open to collaboration, feedback and ideas for useful software.
