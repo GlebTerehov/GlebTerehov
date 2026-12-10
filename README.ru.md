@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="README.md">English</a> · <strong>Русский</strong>
+  <a href="https://github.com/GlebTerehov"><img src="assets/lang-en-idle.svg" width="126" height="34" alt="English — back to profile"></a>&nbsp;
+  <img src="assets/lang-ru-active.svg" width="126" height="34" alt="Русский (текущий язык)">
 </p>
 
 ## Обо мне

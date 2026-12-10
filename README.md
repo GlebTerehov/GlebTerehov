@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  <strong>English</strong> · <a href="README.ru.md">Русский</a>
+  <img src="assets/lang-en-active.svg" width="126" height="34" alt="English (current language)">&nbsp;
+  <a href="README.ru.md"><img src="assets/lang-ru-idle.svg" width="126" height="34" alt="Русская версия"></a>
 </p>
 
 ## About me
