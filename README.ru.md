@@ -26,10 +26,11 @@
 
 ИИ-бот для Telegram, который превращает обычные сообщения в шуточные тексты в стиле разных персонажей. Работает прямо в чатах через инлайн-режим.
 
-*Доступен · На русском языке*
+*Доступен · Открытый код (MIT) · На русском языке*
 
 <p align="left">
-  <a href="https://t.me/slengani_bot"><img src="assets/slengani-telegram.svg" width="224" height="44" alt="Открыть Сленгани в Telegram"></a>
+  <a href="https://t.me/slengani_bot"><img src="assets/slengani-telegram.svg" width="224" height="44" alt="Открыть Сленгани в Telegram"></a>&nbsp;
+  <a href="https://github.com/GlebTerehov/Slengani"><img src="assets/slengani-github.svg" width="224" height="44" alt="Открыть исходники Сленгани на GitHub"></a>
 </p>
 
 ### В корзину!

@@ -26,10 +26,11 @@ I value clear interfaces, natural translations and thoughtful solutions to every
 
 AI-powered Telegram bot that transforms everyday messages into humorous, character-inspired text. Works directly in chats through inline mode.
 
-*Available · Russian language only*
+*Available · Open source (MIT) · Russian language only*
 
 <p align="left">
-  <a href="https://t.me/slengani_bot"><img src="assets/slengani-telegram.svg" width="224" height="44" alt="Open Slengani in Telegram"></a>
+  <a href="https://t.me/slengani_bot"><img src="assets/slengani-telegram.svg" width="224" height="44" alt="Open Slengani in Telegram"></a>&nbsp;
+  <a href="https://github.com/GlebTerehov/Slengani"><img src="assets/slengani-github.svg" width="224" height="44" alt="View Slengani source code on GitHub"></a>
 </p>
 
 ### V Korzinu! — В корзину!
