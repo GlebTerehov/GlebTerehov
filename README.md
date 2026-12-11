@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="GT WALKER — Making digital life simpler." width="100%">
+  <img src="assets/banner.en.svg" alt="GT WALKER — Making digital life simpler." width="100%">
 </p>
 
 <p align="center">
