@@ -43,6 +43,21 @@
   <a href="https://t.me/v_korzinuBot"><img src="assets/v-korzinu-telegram.svg" width="224" height="44" alt="Открыть В корзину! в Telegram"></a>
 </p>
 
+## Вклад в открытые проекты
+
+### HS Reconnector
+
+Утилита для Windows, которая помогает быстро переподключиться к матчу в Hearthstone.
+
+Добавил компактный режим с четырьмя темами, настраиваемые горячие клавиши и переключение между русским и английским языками.
+
+*Изменения вошли в версию 1.1.0 · C# · Windows Forms*
+
+<p align="left">
+  <a href="https://github.com/Nykolyn/hearthstone-reconnect-tool"><img src="assets/hs-reconnector-repository.svg" width="224" height="44" alt="Открыть проект HS Reconnector на GitHub"></a>&nbsp;
+  <a href="https://github.com/Nykolyn/hearthstone-reconnect-tool/pull/4"><img src="assets/hs-reconnector-pr4.svg" width="224" height="44" alt="Мой пул-реквест №4 в HS Reconnector"></a>
+</p>
+
 ## Связь со мной
 
 Открыт к сотрудничеству, обратной связи и идеям полезных программ.

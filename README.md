@@ -43,6 +43,21 @@ Smart shopping assistant with voice and text input, automatic product categoriza
   <a href="https://t.me/v_korzinuBot"><img src="assets/v-korzinu-telegram.svg" width="224" height="44" alt="Open V Korzinu! in Telegram"></a>
 </p>
 
+## Open source contributions
+
+### HS Reconnector
+
+A Windows utility that helps players quickly reconnect to a Hearthstone match.
+
+I added a compact mode with four themes, customizable hotkeys, and a language switcher for English and Russian.
+
+*Released in v1.1.0 · C# · Windows Forms*
+
+<p align="left">
+  <a href="https://github.com/Nykolyn/hearthstone-reconnect-tool"><img src="assets/hs-reconnector-repository.svg" width="224" height="44" alt="View the HS Reconnector repository on GitHub"></a>&nbsp;
+  <a href="https://github.com/Nykolyn/hearthstone-reconnect-tool/pull/4"><img src="assets/hs-reconnector-pr4.svg" width="224" height="44" alt="View my pull request #4 for HS Reconnector"></a>
+</p>
+
 ## Get in touch
 
 I'm open to collaboration, feedback and ideas for useful software.
