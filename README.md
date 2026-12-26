@@ -47,7 +47,7 @@ Smart shopping assistant with voice and text input, automatic product categoriza
 
 ### HS Reconnector
 
-A Windows utility that helps players quickly reconnect to a Hearthstone match.
+A Windows utility that lets you skip combat animations in Hearthstone Battlegrounds.
 
 I added a compact mode with four themes, customizable hotkeys, and a language switcher for English and Russian.
 
